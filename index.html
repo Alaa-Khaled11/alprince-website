@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البرنس | أناقة تعكس شخصيتك</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">
+                    <div class="logo-crown">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 16L3 8L8 11L12 4L16 11L21 8L19 16H5Z" fill="#D4AF37" stroke="#D4AF37" stroke-width="1.5" stroke-linejoin="round"/>
+                            <path d="M5 16V19C5 19.5523 5.44772 20 6 20H18C18.5523 20 19 19.5523 19 19V16" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="12" cy="7" r="1.5" fill="#5D3A1A"/>
+                            <circle cx="5.5" cy="10" r="1" fill="#5D3A1A"/>
+                            <circle cx="18.5" cy="10" r="1" fill="#5D3A1A"/>
+                        </svg>
+                    </div>
+                    <div class="logo-text">
+                        <span class="main">البرنس</span>
+                        <span class="sub">PRINCE COLLECTION</span>
+                    </div>
+                </a>
+
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#">الرئيسية</a></li>
+                    <li><a href="#">المتجر</a></li>
+                    <li><a href="#">العروض</a></li>
+                    <li><a href="#">من نحن</a></li>
+                    <li><a href="#">تواصل معنا</a></li>
+                </ul>
+
+                <div class="nav-icons">
+                    <a class="nav-icon"><i class="fas fa-search"></i></a>
+                    <a class="nav-icon"><i class="fas fa-user"></i></a>
+                    <a class="nav-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="badge">3</span>
+                    </a>
+                    <button class="mobile-menu-btn" onclick="toggleMenu()">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== HERO: TEXT RIGHT, IMAGE LEFT ===== -->
+    <section class="hero">
+        <!-- TEXT ON RIGHT -->
+        <div class="hero-content">
+            <h1>البرنس</h1>
+            <div class="subtitle">أناقة تعكس شخصيتك</div>
+            <div class="hero-divider"></div>
+            <p>اكتشف تشكيلتنا الفريدة من الملابس الرجالية الأنيقة المصممة بأعلى معايير الجودة لإبراز شخصيتك المميزة</p>
+            <a href="#products" class="btn-luxury">
+                تسوق الآن
+                <i class="fas fa-arrow-left"></i>
+            </a>
+        </div>
+
+        <!-- IMAGE ON LEFT -->
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=900&q=85" alt="البرنس - أناقة الرجل">
+        </div>
+    </section>
+
+    <!-- ===== CATEGORIES ===== -->
+    <section class="categories">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">الأقسام</div>
+                <h2 class="section-title">تسوق حسب الفئة</h2>
+                <p class="section-desc">اختر ما يناسبك من تشكيلتنا المتنوعة بأعلى جودة</p>
+            </div>
+
+            <div class="categories-grid">
+                <div class="category-card animate delay-1">
+                    <div class="category-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>القمصان</h3>
+                    <p>تشكيلة واسعة من القمصان الأنيقة بأجود الخامات</p>
+                    <a href="#" class="shop-link">تسوق الآن <i class="fas fa-arrow-left"></i></a>
+                </div>
+
+                <div class="category-card animate delay-2">
+                    <div class="category-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>التيشيرتات</h3>
+                    <p>تيشيرتات عصرية بأحدث التصاميم العالمية</p>
+                    <a href="#" class="shop-link">تسوق الآن <i class="fas fa-arrow-left"></i></a>
+                </div>
+
+                <div class="category-card animate delay-3">
+                    <div class="category-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>البناطيل</h3>
+                    <p>بناطيل تناسب جميع الأذواق والمناسبات</p>
+                    <a href="#" class="shop-link">تسوق الآن <i class="fas fa-arrow-left"></i></a>
+                </div>
+
+                <div class="category-card animate delay-4">
+                    <div class="category-icon">
+                        <i class="fas fa-vest"></i>
+                    </div>
+                    <h3>الجواكيت</h3>
+                    <p>جواكيت أنيقة لإطلالة لا تُنسى</p>
+                    <a href="#" class="shop-link">تسوق الآن <i class="fas fa-arrow-left"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRODUCTS: 8 ITEMS ===== -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="products-header">
+                <div>
+                    <div class="section-label">المتجر</div>
+                    <h2 class="section-title">منتجات مميزة</h2>
+                </div>
+                <div class="nav-arrows">
+                    <button class="nav-arrow"><i class="fas fa-chevron-right"></i></button>
+                    <button class="nav-arrow"><i class="fas fa-chevron-left"></i></button>
+                </div>
+            </div>
+
+            <div class="products-grid">
+                <!-- Row 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500&q=85" alt="جاكيت جلد بني">
+                        <div class="product-overlay">
+                            <button class="quick-view">عرض سريع</button>
+                        </div>
+                        <span class="product-badge">جديد</span>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">جواكيت</div>
+                        <h3>جاكيت جلد بني فاخر</h3>
+                        <div class="product-price">
+                            999 <span class="currency">ر.س</span>
+                            <span class="old-price">1,299 ر.س</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=500&q=85" alt="بنطلون بيج كلاسيكي">
+                        <div class="product-overlay">
+                            <button class="quick-view">عرض سريع</button>
+                        </div>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">بناطيل</div>
+                        <h3>بنطلون بيج كلاسيكي</h3>
+                        <div class="product-price">
+                            699 <span class="currency">ر.س</span>
+                            <span class="old-price">899 ر.س</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.WgD_xEbpxt4kN5GjBFzjRgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="تيشيرت بولو أبيض">
+                        <div class="product-overlay">
+                            <button class="quick-view">عرض سريع</button>
+                        </div>
+                        <span class="product-badge sale">خصم 20%</span>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">تيشيرتات</div>
+                        <h3>تيشيرت بولو أبيض قطني</h3>
+                        <div class="product-price">
+                            799 <span class="currency">ر.س</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&q=85" alt="جاكيت سويدي">
+                        <div class="product-overlay">
+                            <button class="quick-view">عرض سريع</button>
+                        </div>
+                        <span class="product-badge">الأكثر مبيعاً</span>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">جواكيت</div>
+                        <h3>جاكيت سويدي أنيق</h3>
+                        <div class="product-price">
+                            649 <span class="currency">ر.س</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500&q=85" alt="قميص أبيض رسمي">
+                        <div class="product-overlay">
+                            <button class="quick-view">عرض سريع</button>
+                        </div>
+                        <span class="product-badge">جديد</span>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">قمصان</div>
+                        <h3>قميص أبيض رسمي فاخر</h3>
+                        <div class="product-price">
+                            549 <span class="currency">ر.س</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=500&q=85" alt="جاكيت دنيم أزرق">
+                        <div class="product-overlay">
+                            <button class="quick-view">عرض سريع</button>
+                        </div>
+                        <span class="product-badge sale">خصم 15%</span>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">جواكيت</div>
+                        <h3>جاكيت دنيم أزرق عصري</h3>
+                        <div class="product-price">
+                            459 <span class="currency">ر.س</span>
+                            <span class="old-price">540 ر.س</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://th.bing.com/th/id/OIP.M5BW3dvsovlYFEd_-cOV8gAAAA?w=204&h=306&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="بنطلون جينز أسود">
+                        <div class="product-overlay">
+                            <button class="quick-view">عرض سريع</button>
+                        </div>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">بناطيل</div>
+                        <h3>بنطلون جينز أسود سليم</h3>
+                        <div class="product-price">
+                            389 <span class="currency">ر.س</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?w=500&q=85" alt="تيشيرت أسود كاجوال">
+                        <div class="product-overlay">
+                            <button class="quick-view">عرض سريع</button>
+                        </div>
+                        <span class="product-badge">الأكثر مبيعاً</span>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">تيشيرتات</div>
+                        <h3>تيشيرت أسود كاجوال</h3>
+                        <div class="product-price">
+                            299 <span class="currency">ر.س</span>
+                            <span class="old-price">399 ر.س</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="view-all">
+                <a href="#" class="btn-outline-luxury">
+                    عرض جميع المنتجات
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+                    <h3>شحن مجاني</h3>
+                    <p>شحن مجاني لجميع الطلبات داخل المملكة العربية السعودية</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>دفع آمن</h3>
+                    <p>نظام دفع إلكتروني آمن وموثوق 100% لحماية بياناتك</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-undo"></i></div>
+                    <h3>إرجاع سهل</h3>
+                    <p>سياسة إرجاع مرنة خلال 14 يوم من استلام الطلب</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                    <h3>دعم 24/7</h3>
+                    <p>فريق خدمة عملاء متاح على مدار الساعة لمساعدتك</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h3>اشترك في نشرتنا البريدية</h3>
+                    <p>احصل على أحدث العروض والتخفيضات مباشرة إلى بريدك الإلكتروني</p>
+                </div>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني">
+                    <button type="submit">اشتراك</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M5 16L3 8L8 11L12 4L16 11L21 8L19 16H5Z" fill="#D4AF37" stroke="#D4AF37" stroke-width="1.5" stroke-linejoin="round"/>
+                            <path d="M5 16V19C5 19.5523 5.44772 20 6 20H18C18.5523 20 19 19.5523 19 19V16" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                        <span class="footer-logo-text">البرنس</span>
+                    </div>
+                    <p class="footer-desc">وجهتك الأولى للأناقة الرجالية الفاخرة. نقدم تشكيلة مميزة من الملابس العصرية بأعلى معايير الجودة.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-snapchat"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <a href="#">الرئيسية</a>
+                    <a href="#">من نحن</a>
+                    <a href="#">المتجر</a>
+                    <a href="#">العروض</a>
+                    <a href="#">تواصل معنا</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>روابط مهمة</h4>
+                    <a href="#">سياسة الخصوصية</a>
+                    <a href="#">شروط الاستخدام</a>
+                    <a href="#">سياسة الإرجاع</a>
+                    <a href="#">الأسئلة الشائعة</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>تواصل معنا</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</p>
+                        <p><i class="fas fa-phone"></i> 966 50 123 4567+</p>
+                        <p><i class="fas fa-envelope"></i> info@alprince.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة © 2026 البرنس</p>
+                <p>صُنع بإتقان في المملكة العربية السعودية</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
